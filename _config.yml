@@ -1,17 +1,15 @@
-title: "Can's Personal Page"
-description: "Simplicity is a great virtue, but it requires hard work to achieve and education to appreciate. And to make matters worse, complexity sells better. — Edsger Dijkstra"
-url: "www.caneldem.dev"
+title: "Can Eldem"
+description: "Software developer in Ireland. Web applications, developer tools, cloud systems, and practical AI."
+url: "https://www.caneldem.dev"
 baseurl: ""
-author: "Can Eldem"
 
-theme: minima
+# Port 4000 is used by RapidForge on localhost.
+port: 4001
+author: "Can Eldem"
 
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-
-header_pages:
-  - about.md
 
 permalink: /:year/:month/:day/:title/
 

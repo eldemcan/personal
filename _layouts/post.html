@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="post wrap">
+  <header class="post-header">
+    <p class="post-date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+    <h1>{{ page.title | escape }}</h1>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <p class="post-footer"><a class="text-link" href="{{ '/blog/' | relative_url }}">All writing</a></p>
+</article>
